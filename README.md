@@ -22,9 +22,14 @@ Evaluating and updating a webpage
 - Your web page being developed over time on GitHub- you must make use of your provided GitHub in your development work.
 ---
 ## Submission Requirements:
-You must submit:
+You must submit (Canvas):
 - your completed web page,
 - a link to your work on GitHub (in a separate text file is fine),
 - accessibility and usability reports to Canvas.
+
+You must submit (GitHub):
+- your completed webpage (regular contributions)
+- a text file containing your Full Name and Student Number.
+- accessibility and usability reports.
 
 **Note you are not able to submit zip files.**
