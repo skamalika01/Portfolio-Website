@@ -1,6 +1,6 @@
 # CW1-Webpage
 Evaluating and updating a webpage
----
+
 ## Assignment Tasks:
 - Navigate to the module site on Canvas and go to [assignments section](https://herts.instructure.com/courses/125526/assignments). 
 - Download the assigned HTML page, this is what you will use for your work on this assignment. ONLY USE THE PAGE ASSIGNED TO YOU.
@@ -12,4 +12,21 @@ Evaluating and updating a webpage
       - Demonstrate that the final web page conforms to level AA of the WCAG
     - Carry out and submit the results of a heuristic evaluation of your completed web page using Nielsen's heuristics. You are required to use the [template](https://herts.instructure.com/courses/125526/files/11462926?wrap=1) provided in the assignment.
     - Provide THREE (3) recommendations that should be prioritised in the next iteration of development. These must be justified in terms of legal, ethical, professional and commercial factors. Word count 750 +/- 10%
+---
+## Contraints
+- You must use the [WAVE plugin](https://wave.webaim.org/extension/) for your conformance test and no other technology or techniques.
+- You must not involve anyone in the accessibility evaluation or usability evaluation of your web page. Doing so may constitute an academic offence.
+---
+## You are also marked on:
+- Your use HTML, CSS and JavaScript that you have created. You must not use templates or libraries.
+- Your use of software versioning using GitHub- you must make regular contributions to your provided repository on GitHub.
+- Your web page being developed over time on GitHub- you must make use of your provided GitHub in your development work.
+---
+## Submission Requirements:
+You must submit:
+- your completed web page,
+- a link to your work on GitHub (in a separate text file is fine),
+- accessibility and usability reports to Canvas.
+
+!Note you are not able to submit zip files.
 ---
