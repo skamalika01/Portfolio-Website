@@ -28,5 +28,5 @@ You must submit:
 - a link to your work on GitHub (in a separate text file is fine),
 - accessibility and usability reports to Canvas.
 
-!Note you are not able to submit zip files.
+**Note you are not able to submit zip files.**
 ---
