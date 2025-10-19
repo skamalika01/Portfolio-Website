@@ -29,4 +29,3 @@ You must submit:
 - accessibility and usability reports to Canvas.
 
 **Note you are not able to submit zip files.**
----
