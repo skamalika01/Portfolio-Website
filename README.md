@@ -17,7 +17,6 @@ Pages required
   - You must not involve anyone in the accessibility evaluation of your site. Doing so may constitute an academic offence.
 ---
 ## You are also marked on:
-
 - Your use HTML, CSS and JavaScript that you have created. You must not use templates or libraries.
 - Your use of software versioning using GitHub- you must make regular contributions to your repository on GitHub
 - Your site being developed over time on GitHub- you must make use of GitHub in your development work.
@@ -25,7 +24,6 @@ Pages required
 ## What to submit and how
 - GitHub:
   - You must work on your profile site on the GitHub repository you are provided with
-
 - Canvas: In one upload, you are required to submit:
   - A zip file of your profile site downloaded from Github,
   - Your accessibility report (in doc, docx, rtf or pdf) - must not be in zip file
