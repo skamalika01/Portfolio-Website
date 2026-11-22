@@ -15,7 +15,13 @@ nav {
     align-items: center;
     gap: 90px;
     padding: 55px 20px 35px;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #EDBFB2;
 }
+
 
 nav a {
     text-decoration: none;
@@ -383,4 +389,13 @@ body:has(.contact-section) main {
 
 #form-response {
     font-weight: bold;
+}
+
+body:has(.portfolio) nav,
+body:has(.project-details) header,
+body:has(.contact-section) header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #EDBFB2;
 }
