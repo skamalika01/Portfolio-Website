@@ -1,0 +1,205 @@
+
+/* General styling */
+body {
+    background-color: #EDBFB2;
+    font-family: Georgia, serif;
+    margin: 0;
+    padding: 0;
+    color: #292525;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 90px;
+    padding: 55px 20px 35px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #9C1A00;
+    font-size: 18px;
+    letter-spacing: 1px;
+    font-weight: normal;
+}
+
+nav a:hover {
+    color: #A94F4F;
+    font-family: "Castoro Titling", serif;
+}
+
+/* Main content */
+main {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 65px;
+    align-items: center;
+    max-width: 1100px;
+    margin: 35px auto 55px;
+    padding: 0 30px;
+}
+
+/* Text section */
+main section:first-child {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+main h1 {
+    font-size: 55px;
+    margin-bottom: 25px;
+    color: #D45B5B;
+    font-family: "Ephesis", cursive;
+}
+
+main h2 {
+    font-size: 23px;
+    font-weight: normal;
+}
+
+main p {
+    font-size: 16px;
+    font-family: "Bpmf Zihi Kai Std", sans-serif;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* Picture section */
+main section:last-child {
+    grid-column: 1;
+    grid-row: 1;
+    position: relative;
+    top:40px;
+    left: -5px;
+}
+
+main img {
+    width: 150%;
+    height: 480px;
+    transform: translateX(-60px);
+    object-fit: contain;
+    object-position: left center;
+    display: block;
+}
+
+
+
+/* Footer */
+footer {
+    max-width: 1100px;
+    margin: 110px auto 0;
+    padding: 20px 0;
+    font-size: 13px;
+    text-align: center;
+}
+
+
+/* Responsive layout */
+@media (max-width: 768px) 
+{
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    main {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin-top: 20px;
+    }
+
+    main section:first-child,
+    main section:last-child {
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    main img {
+        height: 350px;
+    }
+
+    main h1 {
+        font-size: 30px;
+    }
+}
+
+
+/* Technical Interests positioning */
+body:has(.interest-text) main {
+    display: block;
+    max-width: 1100px;
+    margin: -40px 0 55px 3%;
+    padding: 0 30px;
+}
+
+main section.interest-text {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.interest-image {
+    grid-column: 2;
+    grid-row: 1;
+    transform: translateX(270px);
+}
+
+body:has(.interest-text) .interest-text {
+    max-width: 1100px;
+}
+.interest-content {
+    width: 690px;
+}
+
+.interest-row {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 50px;
+    align-items: start;
+}
+
+.interest-image {
+    position: relative;
+}
+
+.interest-image img {
+    width: 250px;
+    height: auto;
+    display: block;
+}
+
+.interest-image .image-one {
+    margin-top: 130px;
+    position: relative;
+    z-index: 1;
+    left: -130px;
+}
+
+.interest-image .image-two {
+    position: absolute;
+    width: 250px;
+    height: auto;
+    top: 250px;
+    left: 70px;
+    z-index: 2;
+}
+
+/* Cybersecurity image positioning */
+.interest-row:nth-of-type(2) .image-one {
+    margin-top: 30px;
+}
+
+.interest-row:nth-of-type(2) .image-two {
+    top: 150px;
+}
+
+.interest-row:nth-of-type(3) .image-one {
+    margin-top: 70px;
+    top: -50px;
+}
+
+.interest-row:nth-of-type(3) .image-two {
+    top: 150px;
+}
