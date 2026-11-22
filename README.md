@@ -3,6 +3,7 @@ Evaluating and updating a webpage
 
 ## Assignment Tasks:
 - Create a profile site, using GitHub for version control, that can be used to support you in building your portfolio of work and applying for placements:
+
 Pages required
   - About you- include name, year of study and award you are studying for. You must also include a suitable image of you or a placeholder image if you prefer. 
   - Technical interests (pertinent to the area of work you are interested in)- note this is not a tutorial section, but should contain a title of the technical interest and a 1 - 2 paragraphs about your interest. An appropriate image or placeholder image should be included.

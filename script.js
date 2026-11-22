@@ -9,5 +9,6 @@ if (contactForm) {
             "Thank you! Your message has been submitted successfully.";
 
         contactForm.reset();
+        
     });
 }
